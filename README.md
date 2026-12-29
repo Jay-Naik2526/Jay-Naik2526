@@ -9,7 +9,7 @@
 </p>
 
 <p>
-  <a href="https://jaynaik.antideploy.app"><img src="https://img.shields.io/badge/Portfolio-jaynaik.antideploy.app-0b2a44?style=for-the-badge&logo=googlechrome&logoColor=7cf3ff" alt="Portfolio" /></a>
+  <a href="https://jaynaik-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-jaynaik--portfolio.vercel.app-0b2a44?style=for-the-badge&logo=googlechrome&logoColor=7cf3ff" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/jay-naik-68a00231a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0b2a44?style=for-the-badge&logo=linkedin&logoColor=7cf3ff" alt="LinkedIn" /></a>
   <a href="https://github.com/Jay-Naik2526/deep-dive/blob/main/public/Jay_Naik_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-One%20page%20PDF-0b2a44?style=for-the-badge&logo=adobeacrobatreader&logoColor=7cf3ff" alt="Résumé" /></a>
   <a href="mailto:naikjay208@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-0b2a44?style=for-the-badge&logo=gmail&logoColor=7cf3ff" alt="Email" /></a>
@@ -61,7 +61,7 @@ const jay = {
 
 <table>
   <tr>
-    <td width="50%"><a href="https://jaynaik.antideploy.app"><img src="assets/card-deep-dive.svg" alt="Deep Dive, this portfolio" width="100%" /></a></td>
+    <td width="50%"><a href="https://jaynaik-portfolio.vercel.app"><img src="assets/card-deep-dive.svg" alt="Deep Dive, this portfolio" width="100%" /></a></td>
     <td width="50%"><a href="https://coding-club-nmims.vercel.app"><img src="assets/card-coding-club.svg" alt="The Coding Club" width="100%" /></a></td>
   </tr>
   <tr>
@@ -88,19 +88,19 @@ const jay = {
 
 | Project | What it is | Stack | Live | Code |
 |:--|:--|:--|:-:|:-:|
-| **Deep Dive** | This portfolio. A descent through water, with a chat that answers only from the site's own writing | React 19 · TypeScript · Three.js · GLSL · Vite | [site](https://jaynaik.antideploy.app) | [repo](https://github.com/Jay-Naik2526/deep-dive) |
+| **Deep Dive** | This portfolio. A descent through water, with a chat that answers only from the site's own writing | React 19 · TypeScript · Three.js · GLSL · Vite | [site](https://jaynaik-portfolio.vercel.app) | [repo](https://github.com/Jay-Naik2526/deep-dive) |
 | **The Coding Club** | Club platform: events, live code judge, real-time leaderboard, CTF, admin panel | React 19 · Three.js · Express · MongoDB · Socket.IO · Judge0 | [site](https://coding-club-nmims.vercel.app) | |
 | **Kupakosh** | Well-memory system for Oil India (SIH 2026). I led the team | Python · Next.js · RAG | [site](https://kupakosh.duckdns.org/) | [repo](https://github.com/Jay-Naik2526/kupakosh) |
 | **NiyamKosh** | Finds the right Indian Standard for a procurement need (SIH 2026). 27,687 standards, 4,917 tenders, none invented | FastAPI · MiniLM + BM25 · Cross-encoder · Bhashini | [site](https://niyamkosh.indiasouthcentral.cloudapp.azure.com/) | [repo](https://github.com/Jay-Naik2526/niyamkosh) |
-| **OR/Studio** | Free in-browser Operations Research workbench, a modern TORA. 174 tests | React 19 · TypeScript · Vite · Tailwind | [site](https://or-studio.antideploy.app/) | [repo](https://github.com/Jay-Naik2526/or-studio) |
-| **StudySync** | Live attendance, marks and mentor platform for real students | React 19 · Node.js · MongoDB · Playwright · Gemini | [site](https://studysync-inky.vercel.app) | [repo](https://github.com/Jay-Naik2526/studysync) |
+| **OR/Studio** | Free in-browser Operations Research workbench, a modern TORA. 452 tests | React 19 · TypeScript · Vite · Tailwind | [site](https://or-studio.antideploy.app/) | [repo](https://github.com/Jay-Naik2526/or-studio) |
+| **StudySync** | Live attendance, marks and mentor platform for real students | React 19 · Node.js · MongoDB · Playwright · Gemini | [site](https://studysync-inky.vercel.app) | |
 | **Ambiora Techfest** | Official techfest site. 500+ visitors, zero downtime | React · Tailwind · Vercel | [site](https://ambiora-techfest.vercel.app) | [repo](https://github.com/Jay-Naik2526/ambiora-techfest) |
 | **Flavium Official** | Sports fest site styled as a live broadcast, with an admin page for scores | React · Vite · Vercel | [site](https://flavium-official.vercel.app) | [repo](https://github.com/Jay-Naik2526/flavium-official) |
 | **Skyflix** | Movies and series catalogue with a full admin panel | React · Tailwind · Node.js · MongoDB | [site](https://skyflixer.fun) | [repo](https://github.com/Jay-Naik2526/skyflix) |
 | **FireGuard** | Smart fire evacuation: ESP32 sensors, Dijkstra routes, MQTT alerts | Python · Flask · ESP32 · MQTT | | [repo](https://github.com/Jay-Naik2526/fire-evacuation-system) |
 | **W8 Fitness** | Gym management with client, admin and trainer portals | React · TypeScript · Tailwind | [site](https://w8-fitness.vercel.app) | [repo](https://github.com/Jay-Naik2526/W8-fitness) |
 
-**[All 23 projects, each with a full writeup, are in the reef →](https://jaynaik.antideploy.app)**
+**[All 30 projects, each with a full writeup, are in the reef →](https://jaynaik-portfolio.vercel.app)**
 
 ---
 
@@ -150,7 +150,7 @@ const jay = {
 - **Python for Everybody**, University of Michigan / Coursera (5-course specialization)
 - **Crash Course on Python**, Google / Coursera
 - **Google Student Ambassador 2026**
-- Every certificate, with its verify link, is on the [portfolio](https://jaynaik.antideploy.app)
+- Every certificate, with its verify link, is on the [portfolio](https://jaynaik-portfolio.vercel.app)
 
 ---
 
@@ -160,7 +160,7 @@ const jay = {
 
 [![Email](https://img.shields.io/badge/naikjay208%40gmail.com-0b2a44?style=for-the-badge&logo=gmail&logoColor=7cf3ff)](mailto:naikjay208@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/in%2Fjay--naik--68a00231a-0b2a44?style=for-the-badge&logo=linkedin&logoColor=7cf3ff)](https://www.linkedin.com/in/jay-naik-68a00231a/)
-[![Portfolio](https://img.shields.io/badge/jaynaik.antideploy.app-0b2a44?style=for-the-badge&logo=googlechrome&logoColor=7cf3ff)](https://jaynaik.antideploy.app)
+[![Portfolio](https://img.shields.io/badge/jaynaik--portfolio.vercel.app-0b2a44?style=for-the-badge&logo=googlechrome&logoColor=7cf3ff)](https://jaynaik-portfolio.vercel.app)
 
 <br/>
 
